@@ -353,7 +353,3 @@ $adminRole = $_SESSION['admin_role'] ?? 'Administrator';
         </div>
     </div>
 </nav>
-
-<h1>test</h1>
-<h1>test</h1>
-<h1>test</h1>
