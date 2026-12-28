@@ -173,6 +173,30 @@ include __DIR__ . '/../includes/header.php';
             </a>
         </li>
 
+        <!-- Courses -->
+        <li class="nav-item">
+            <a href="/php_7_8_workspace/school_management/courses/index.php" class="nav-link">
+                <i class="bi bi-book"></i>
+                <span>Courses</span>
+            </a>
+        </li>
+
+        <!-- Enrollments -->
+        <li class="nav-item">
+            <a href="/php_7_8_workspace/school_management/enrollments/index.php" class="nav-link">
+                <i class="bi bi-card-checklist"></i>
+                <span>Enrollments</span>
+            </a>
+        </li>
+
+        <!-- Users -->
+        <li class="nav-item">
+            <a href="/php_7_8_workspace/school_management/users/index.php" class="nav-link">
+                <i class="bi bi-person-gear"></i>
+                <span>Users</span>
+            </a>
+        </li>
+
         <!-- Staff -->
         <li class="nav-item">
             <a href="staff.php" class="nav-link">
